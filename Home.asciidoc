@@ -3,7 +3,9 @@ Welcome to the SkyNet wiki!
 A all in one AI that answers your question. 
 
 **Released on: November 9th 2020.**
+
 **Made By: Plasmic Team.**
+
 **Language used: Python.**
 
 Use a proper sentence to execute the answer.
