@@ -7,6 +7,7 @@ A all in one AI that answers your question.
 **Language used: Python.**
 
 Use a proper sentence to execute the answer.
+
 Ex: Capital of Australia.
 
 
